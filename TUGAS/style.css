@@ -1,358 +1,122 @@
-/* ==========================================================================
-   SELARAS COFFEE - Custom External CSS
-   Tema: Minimalis, Hangat, & Elegan (Identitas Brand Kopi Lokal)
-   Palet Warna:
-   - Espresso: #362214
-   - Warm Cream: #faf6f0
-   - Caramel / Terracotta: #b97a47
-   - Soft Border: #eadccf
-   ========================================================================== */
-
-/* Variabel Warna & Properti */
+/* SELARAS COFFEE - desain alternatif */
 :root {
-  --color-espresso: #362214;
-  --color-espresso-dark: #24160c;
-  --color-cream: #faf6f0;
-  --color-cream-subtle: #f2eae0;
-  --color-caramel: #b97a47;
-  --color-caramel-hover: #9e6435;
-  --color-text-body: #3d332a;
-  --color-text-muted: #786d63;
-  --color-border: #eadccf;
+  --forest: #243b32;
+  --forest-dark: #182b24;
+  --sage: #dce5d8;
+  --cream: #f7f5ed;
+  --paper: #fffefa;
+  --copper: #bd8057;
+  --ink: #26352d;
+  --muted: #737c72;
+  --line: #e5e5d9;
 }
-
-/* Base Styling & Scroll */
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: 'Poppins', sans-serif;
-  color: var(--color-text-body);
-  background-color: #ffffff;
-  line-height: 1.6;
-}
-
-/* Offset scroll agar tidak tertutup sticky navbar */
-section[id],
-header[id] {
-  scroll-margin-top: 76px;
-}
-
-/* Heading Typography */
-h1, h2, h3, h4, h5, .navbar-brand {
-  font-family: 'Playfair Display', serif;
-  color: var(--color-espresso);
-  font-weight: 700;
-}
-
-/* ==========================================================================
-   1. NAVBAR
-   ========================================================================== */
-.navbar-selaras {
-  background-color: var(--color-espresso);
-  padding-top: 0.9rem;
-  padding-bottom: 0.9rem;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-}
-
-.navbar-selaras .navbar-brand {
-  color: var(--color-cream);
-  font-size: 1.35rem;
-  letter-spacing: 0.5px;
-}
-
-.navbar-selaras .navbar-brand i {
-  color: var(--color-caramel);
-  margin-right: 6px;
-}
-
-.navbar-selaras .nav-link {
-  color: #dfd5cb !important;
-  font-size: 0.95rem;
-  font-weight: 500;
-  padding-left: 1rem !important;
-  padding-right: 1rem !important;
-  transition: color 0.2s ease;
-}
-
-.navbar-selaras .nav-link:hover,
-.navbar-selaras .nav-link:focus {
-  color: var(--color-caramel) !important;
-}
-
-/* ==========================================================================
-   TOMBOL (BUTTONS)
-   ========================================================================== */
-.btn-selaras {
-  background-color: var(--color-caramel);
-  border-color: var(--color-caramel);
-  color: #ffffff;
-  font-weight: 500;
-  border-radius: 50px;
-  padding: 0.6rem 1.6rem;
-  transition: all 0.2s ease;
-}
-
-.btn-selaras:hover,
-.btn-selaras:focus {
-  background-color: var(--color-caramel-hover);
-  border-color: var(--color-caramel-hover);
-  color: #ffffff;
-}
-
-.btn-selaras-outline {
-  background-color: transparent;
-  border: 1.5px solid var(--color-espresso);
-  color: var(--color-espresso);
-  font-weight: 500;
-  border-radius: 50px;
-  padding: 0.6rem 1.6rem;
-  transition: all 0.2s ease;
-}
-
-.btn-selaras-outline:hover {
-  background-color: var(--color-espresso);
-  color: var(--color-cream);
-}
-
-/* ==========================================================================
-   2. HERO SECTION
-   ========================================================================== */
-.hero-section {
-  background-color: var(--color-cream);
-  padding: 90px 0 80px;
-  border-bottom: 1px solid var(--color-border);
-}
-
-.hero-title {
-  font-size: clamp(2rem, 4.5vw, 3.2rem);
-  line-height: 1.25;
-  margin-bottom: 1.2rem;
-}
-
-.hero-title span {
-  color: var(--color-caramel);
-}
-
-.hero-subtitle {
-  color: var(--color-text-muted);
-  font-size: 1.1rem;
-  max-width: 650px;
-  margin: 0 auto 2rem;
-}
-
-/* ==========================================================================
-   SECTION TITLE
-   ========================================================================== */
-.section-padding {
-  padding: 70px 0;
-}
-
-.section-bg-alt {
-  background-color: var(--color-cream);
-}
-
-.section-title {
-  font-size: 2rem;
-  margin-bottom: 0.5rem;
-}
-
-.section-divider {
-  width: 48px;
-  height: 3px;
-  background-color: var(--color-caramel);
-  margin: 0.6rem auto 1rem;
-  border-radius: 2px;
-}
-
-.section-subtitle {
-  color: var(--color-text-muted);
-  font-size: 0.95rem;
-  margin-bottom: 2.5rem;
-}
-
-/* ==========================================================================
-   4. ALERT (NOTIFIKASI PROMO)
-   ========================================================================== */
-.alert-selaras {
-  background-color: #fff9f3;
-  color: var(--color-espresso);
-  border: 1px solid var(--color-border);
-  border-left: 5px solid var(--color-caramel);
-  border-radius: 8px;
-  padding: 1rem 1.25rem;
-}
-
-.alert-selaras .alert-link {
-  color: var(--color-caramel-hover);
-  font-weight: 600;
-  text-decoration: underline;
-  cursor: pointer;
-}
-
-/* ==========================================================================
-   3. CARD PRODUK
-   ========================================================================== */
-.card-produk {
-  background-color: #ffffff;
-  border: 1px solid var(--color-border);
-  border-radius: 12px;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.card-produk:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 10px 24px rgba(54, 34, 20, 0.08);
-}
-
-.card-produk .icon-wrap {
-  width: 64px;
-  height: 64px;
-  line-height: 64px;
-  border-radius: 50%;
-  background-color: var(--color-cream);
-  color: var(--color-caramel);
-  font-size: 1.8rem;
-  margin: 0 auto 1.2rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.card-produk .card-title {
-  font-size: 1.25rem;
-  margin-bottom: 0.6rem;
-}
-
-.card-produk .card-text {
-  color: var(--color-text-muted);
-  font-size: 0.9rem;
-  margin-bottom: 1.2rem;
-}
-
-.card-produk .product-price {
-  font-weight: 600;
-  font-size: 1.1rem;
-  color: var(--color-caramel-hover);
-  margin-bottom: 0;
-}
-
-.badge-selaras {
-  background-color: var(--color-cream-subtle);
-  color: var(--color-espresso);
-  font-family: 'Poppins', sans-serif;
-  font-size: 0.75rem;
-  font-weight: 500;
-  padding: 0.35rem 0.75rem;
-  border-radius: 50px;
-  border: 1px solid var(--color-border);
-}
-
-/* ==========================================================================
-   6. FORM KONTAK
-   ========================================================================== */
-.contact-card {
-  background-color: #ffffff;
-  border: 1px solid var(--color-border);
-  border-radius: 14px;
-  padding: 2.2rem;
-  box-shadow: 0 6px 20px rgba(54, 34, 20, 0.05);
-}
-
-.form-label {
-  font-size: 0.9rem;
-  font-weight: 500;
-  color: var(--color-espresso);
-}
-
-.form-control,
-.form-select {
-  border: 1px solid var(--color-border);
-  border-radius: 8px;
-  padding: 0.65rem 0.9rem;
-  font-size: 0.95rem;
-  color: var(--color-text-body);
-}
-
-.form-control:focus,
-.form-select:focus {
-  border-color: var(--color-caramel);
-  box-shadow: 0 0 0 0.2rem rgba(185, 122, 71, 0.2);
-}
-
-/* ==========================================================================
-   5. MODAL
-   ========================================================================== */
-.modal-content {
-  border-radius: 12px;
-  border: 1px solid var(--color-border);
-  overflow: hidden;
-}
-
-.modal-header {
-  background-color: var(--color-espresso);
-  color: var(--color-cream);
-  border-bottom: none;
-  padding: 1.1rem 1.5rem;
-}
-
-.modal-header .modal-title {
-  color: var(--color-cream);
-  font-size: 1.25rem;
-}
-
-.modal-header .btn-close {
-  filter: invert(1);
-  opacity: 0.8;
-}
-
-.modal-body {
-  padding: 1.5rem;
-  font-size: 0.95rem;
-  color: var(--color-text-body);
-}
-
-.modal-footer {
-  border-top: 1px solid var(--color-border);
-  padding: 0.9rem 1.5rem;
-}
-
-/* ==========================================================================
-   7. FOOTER
-   ========================================================================== */
-.footer-selaras {
-  background-color: var(--color-espresso-dark);
-  color: #dfd5cb;
-  padding: 45px 0 25px;
-  border-top: 3px solid var(--color-caramel);
-}
-
-.footer-selaras h5 {
-  color: var(--color-cream);
-  font-size: 1.2rem;
-  margin-bottom: 0.8rem;
-}
-
-.footer-selaras p {
-  font-size: 0.9rem;
-  margin-bottom: 0.4rem;
-}
-
-.footer-selaras a {
-  color: #dfd5cb;
-  text-decoration: none;
-  transition: color 0.2s ease;
-}
-
-.footer-selaras a:hover {
-  color: var(--color-caramel);
-}
-
-.footer-bottom {
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-  margin-top: 25px;
-  padding-top: 20px;
-  font-size: 0.85rem;
-  color: #9f9387;
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: 'DM Sans', sans-serif; color: var(--ink); background: var(--paper); line-height: 1.7; }
+h1,h2,h3,h4,.navbar-brand,.footer-brand { font-family: 'Playfair Display', serif; }
+section[id],header[id] { scroll-margin-top: 82px; }
+.navbar-coffee { background: var(--forest); padding: 15px 0; box-shadow: 0 5px 20px #17271f20; }
+.navbar-brand { color: #fff !important; font-size: 1.55rem; letter-spacing: .3px; }
+.navbar-brand i,.footer-brand i { color: #d6a47d; margin-right: 5px; }
+.navbar-brand span,.footer-brand span { color: #d6a47d; }
+.navbar-coffee .nav-link { color: #e2e8df !important; font-size: .93rem; margin: 0 7px; }
+.navbar-coffee .nav-link:hover { color: #d6a47d !important; }
+.btn-light-coffee { background: #f2eee2; color: var(--forest); border: 0; border-radius: 5px; padding: 10px 20px; font-weight: 700; }
+.btn-light-coffee:hover { background: #dce5d8; color: var(--forest-dark); }
+.hero { background: var(--cream); padding: 88px 0 95px; overflow: hidden; }
+.eyebrow,.section-kicker { display: inline-flex; align-items: center; gap: 9px; color: #9a6b4b; font-size: .73rem; font-weight: 700; letter-spacing: 2px; }
+.eyebrow span { display: inline-block; width: 28px; height: 2px; background: var(--copper); }
+.hero h1 { color: var(--forest); font-size: clamp(3rem,6vw,5.2rem); line-height: 1.08; margin: 22px 0; }
+.hero h1 em,.section-heading em,.partner-section em { color: var(--copper); font-weight: 600; }
+.hero-copy { color: var(--muted); max-width: 520px; font-size: 1.08rem; margin-bottom: 28px; }
+.btn-coffee { background: var(--forest); color: white; border: 1px solid var(--forest); padding: 13px 23px; border-radius: 4px; font-weight: 600; }
+.btn-coffee:hover { background: var(--copper); border-color: var(--copper); color: white; }
+.btn-outline-coffee { border: 1px solid #9da99c; color: var(--forest); padding: 13px 23px; border-radius: 4px; font-weight: 600; }
+.btn-outline-coffee:hover { background: var(--sage); color: var(--forest); }
+.hero-note { margin-top: 30px; color: #758174; font-size: .85rem; }
+.hero-note i { color: #879a79; margin-right: 7px; }
+.hero-art { min-height: 390px; position: relative; display: flex; align-items: center; justify-content: center; }
+.art-circle { width: 330px; height: 330px; border-radius: 50%; background: #dce5d8; position: absolute; }
+.coffee-cup { width: 220px; height: 220px; background: #f9f6eb; border: 13px solid #fffefa; border-radius: 50%; display: grid; place-items: center; color: var(--copper); font-size: 7rem; position: relative; box-shadow: 0 20px 45px #243b3220; transform: rotate(-9deg); }
+.art-label { position: absolute; bottom: 22px; left: 0; background: var(--forest); color: white; padding: 17px 22px; transform: rotate(-4deg); box-shadow: 0 10px 25px #182b2425; }
+.art-label small { display: block; color: #d9b28f; font-size: .6rem; letter-spacing: 2px; }
+.art-label strong { font: 600 1.2rem 'Playfair Display',serif; line-height: 1.2; }
+.art-stamp { position: absolute; top: 28px; right: 8px; border: 1px solid var(--copper); border-radius: 50%; width: 92px; height: 92px; display: grid; place-items: center; text-align: center; color: #9b704f; font-size: .7rem; font-weight: 700; line-height: 1.25; transform: rotate(12deg); }
+.promo-strip { background: white; margin-top: -28px; position: relative; z-index: 2; padding: 20px 25px; display: flex; align-items: center; gap: 16px; box-shadow: 0 12px 35px #243b3210; border: 1px solid var(--line); }
+.promo-icon { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: var(--sage); color: var(--forest); font-size: 1.3rem; }
+.promo-strip strong { color: var(--forest); }
+.promo-strip p { margin: 0; color: var(--muted); font-size: .88rem; }
+.btn-promo { color: var(--copper); font-weight: 700; white-space: nowrap; }
+.btn-promo:hover { color: var(--forest); }
+.section-space { padding: 90px 0; }
+.about-art { min-height: 380px; background: #e8ede3; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+.about-blob { width: 250px; height: 300px; border-radius: 48% 52% 45% 55%; background: #bd8057; transform: rotate(24deg); opacity: .9; }
+.about-beans { position: absolute; display: flex; gap: 13px; transform: rotate(-35deg); }
+.about-beans i { font-size: 3.8rem; color: #4a382c; }
+.about-caption { position: absolute; right: 25px; bottom: 25px; background: var(--forest); color: white; padding: 18px 23px; font: 600 1.25rem/1.15 'Playfair Display',serif; }
+.about-number { position: absolute; top: 20px; left: 22px; color: var(--forest); font-size: .7rem; letter-spacing: 2px; font-weight: 700; }
+.section-heading { color: var(--forest); font-size: clamp(2.1rem,4vw,3.1rem); line-height: 1.18; margin: 12px 0 20px; }
+.body-copy { color: var(--muted); }
+.value-item { display: flex; gap: 12px; align-items: flex-start; }
+.value-item i { color: var(--copper); font-size: 1.5rem; }
+.value-item strong,.value-item small { display: block; }
+.value-item strong { color: var(--forest); }
+.value-item small { color: var(--muted); font-size: .82rem; }
+.menu-section { background: var(--cream); }
+.section-top { max-width: 650px; margin: 0 auto 35px; }
+.menu-card { background: white; height: 100%; border: 1px solid #e9e7dc; transition: .25s ease; }
+.menu-card:hover { transform: translateY(-7px); box-shadow: 0 18px 35px #243b3215; }
+.menu-visual { height: 210px; display: grid; place-items: center; position: relative; overflow: hidden; }
+.menu-visual i { font-size: 5rem; color: #fff8e9; filter: drop-shadow(0 10px 10px #182b2430); }
+.visual-one { background: #9a765a; }
+.visual-two { background: #8c9c8a; }
+.visual-three { background: #b78b6a; }
+.menu-tag { position: absolute; top: 15px; left: 15px; background: #fffefa; color: var(--forest); padding: 5px 10px; font-size: .63rem; letter-spacing: 1px; font-weight: 700; }
+.menu-info { padding: 22px; }
+.menu-info h3 { color: var(--forest); font-size: 1.35rem; margin: 0; }
+.menu-info strong { color: #a66d49; font-size: .9rem; white-space: nowrap; }
+.menu-info p { color: var(--muted); font-size: .9rem; min-height: 72px; margin: 14px 0; }
+.menu-info a,.menu-foot a { color: var(--forest); text-decoration: none; font-weight: 700; font-size: .88rem; }
+.menu-info a:hover,.menu-foot a:hover { color: var(--copper); }
+.menu-foot { margin-top: 35px; color: var(--muted); }
+.menu-foot a { margin-left: 8px; }
+.partner-section { background: var(--forest); padding: 65px 0; color: white; }
+.light-kicker { color: #d6a47d; }
+.partner-section h2 { font-size: clamp(2.2rem,4vw,3.2rem); line-height: 1.15; margin: 12px 0; }
+.partner-section p { color: #c6d0c5; max-width: 590px; margin: 0; }
+.contact-section { background: #fffefa; }
+.contact-box { background: white; border: 1px solid var(--line); padding: 35px; box-shadow: 0 15px 40px #243b320c; }
+.form-label { color: var(--forest); font-weight: 700; font-size: .88rem; }
+.form-control,.form-select { border: 1px solid #dfe3d9; border-radius: 3px; padding: 12px 14px; }
+.form-control:focus,.form-select:focus { border-color: #8d9c86; box-shadow: 0 0 0 .2rem #dce5d880; }
+.footer-coffee { background: var(--forest-dark); color: #d9e0d7; padding: 55px 0 20px; }
+.footer-brand { color: white; text-decoration: none; font-size: 1.7rem; }
+.footer-desc { color: #aebcaf; max-width: 330px; margin-top: 15px; }
+.footer-coffee h5 { color: white; font: 700 1rem 'DM Sans',sans-serif; margin-bottom: 18px; }
+.footer-coffee p { color: #b9c5b8; font-size: .87rem; margin-bottom: 8px; }
+.footer-coffee p i { color: #d6a47d; margin-right: 8px; }
+.social-links { display: flex; gap: 10px; margin-top: 15px; }
+.social-links a { width: 34px; height: 34px; border: 1px solid #627568; color: white; display: grid; place-items: center; text-decoration: none; }
+.social-links a:hover { background: var(--copper); }
+.footer-bottom { border-top: 1px solid #405247; margin-top: 35px; padding-top: 18px; text-align: center; color: #8fa092; font-size: .8rem; }
+.promo-modal .modal-header { background: var(--forest); color: white; }
+.promo-modal .modal-title { font-family: 'Playfair Display',serif; }
+.promo-modal .modal-title i { color: #e3b58d; }
+.promo-modal .modal-body { padding: 28px; color: var(--muted); }
+.promo-modal .modal-body h6,.promo-modal .modal-body strong { color: var(--forest); }
+.discount { color: var(--copper); font: 800 4rem 'Playfair Display',serif; line-height: 1; }
+.discount small { font: 700 1rem 'DM Sans',sans-serif; }
+@media (max-width: 767px) {
+  .hero { padding: 60px 0 75px; }
+  .hero-art { min-height: 300px; margin-top: 5px; }
+  .art-circle { width: 250px; height: 250px; }
+  .coffee-cup { width: 175px; height: 175px; font-size: 5.5rem; }
+  .art-label { left: 5px; bottom: 0; }
+  .art-stamp { right: 0; top: 0; }
+  .promo-strip { flex-wrap: wrap; padding: 18px; }
+  .promo-strip .btn-promo { margin-left: 60px !important; padding-left: 0; }
+  .section-space { padding: 65px 0; }
+  .about-art { min-height: 300px; }
+  .contact-box { padding: 22px; }
+  .menu-foot a { display: block; margin: 5px 0 0; }
 }

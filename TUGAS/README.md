@@ -1,29 +1,30 @@
-# PRAK 09-DESAIN WEB A-NURISTYA PUTRI AGUSTINA-4525210055
-# Selaras Coffee ☕
+# PRAK 10-DESAIN WEB A-NEVILLA GHILAR APRYANTI-4525210054
+# Selaras Coffee
 
-Website Selaras Coffee merupakan website profil UMKM kopi lokal yang menyediakan informasi mengenai produk kopi, profil usaha, promo, serta layanan kemitraan bisnis. Website ini dibuat untuk memperkenalkan produk kopi Nusantara kepada pelanggan dan memberikan informasi bagi calon mitra usaha.
+Website Selaras Coffee merupakan website profil UMKM kopi lokal yang menyediakan informasi mengenai produk kopi, profil usaha, promo, serta layanan pemesanan dan kemitraan. Website ini dibuat untuk memperkenalkan produk kopi lokal dengan tampilan modern, natural, dan nyaman digunakan.
 
-## 📌 Fitur Website
+## Fitur Website
 
-- **Beranda** – Menampilkan informasi utama dan pengenalan Selaras Coffee.
-- **Tentang Kami** – Menampilkan profil usaha, keunggulan, dan informasi mengenai kualitas produk.
-- **Produk Unggulan** – Menampilkan daftar produk kopi beserta deskripsi dan harga.
-- **Promo** – Menampilkan informasi promo pelanggan baru dan kemitraan melalui modal.
-- **Form Kontak** – Formulir untuk pelanggan dan calon mitra yang ingin menghubungi Selaras Coffee.
+- **Beranda** – Menampilkan informasi utama, slogan, dan pengenalan Selaras Coffee.
+- **Tentang Kami** – Menampilkan cerita usaha, keunggulan, dan komitmen terhadap kualitas kopi lokal.
+- **Menu Kopi** – Menampilkan tiga pilihan produk kopi beserta deskripsi dan harga.
+- **Promo** – Menampilkan informasi diskon 15% untuk pelanggan baru melalui modal.
+- **Kemitraan** – Menampilkan informasi peluang kerja sama dengan Selaras Coffee.
+- **Form Kontak** – Formulir untuk pemesanan, pertanyaan, dan pengajuan kerja sama.
 - **Notifikasi** – Menampilkan pemberitahuan ketika formulir berhasil dikirim.
-- **Navbar Responsif** – Navigasi website yang dapat menyesuaikan ukuran layar.
-- **Footer** – Menampilkan informasi kontak, alamat, dan jam operasional.
+- **Navbar Responsif** – Navigasi website yang menyesuaikan ukuran layar.
+- **Footer** – Menampilkan informasi alamat, email, nomor telepon, dan jam operasional.
 
-## 🛠️ Teknologi yang Digunakan
+## Teknologi yang Digunakan
 
 - HTML5 – Membuat struktur halaman website.
-- CSS3 – Mengatur tampilan dan desain website.
+- CSS3 – Mengatur tampilan, warna, dan desain website.
 - Bootstrap 5.3.3 – Membantu membuat layout dan komponen responsif.
 - Bootstrap Icons – Menampilkan ikon pada website.
-- JavaScript – Mengatur interaksi form dan notifikasi.
-- Google Fonts – Menggunakan font Playfair Display dan Poppins.
+- JavaScript – Mengatur interaksi form, validasi, dan notifikasi.
+- Google Fonts – Menggunakan font Playfair Display dan DM Sans.
 
-## 📂 Struktur Folder
+## Struktur Folder
 
 ```text
 Selaras-Coffee/
@@ -33,30 +34,31 @@ Selaras-Coffee/
 └── README.md
 ```
 
-## 🎨 Desain Website
+## Desain Website
 
-Website Selaras Coffee menggunakan konsep desain minimalis, hangat, dan elegan dengan perpaduan warna:
+Website Selaras Coffee menggunakan konsep desain minimalis, natural, dan hangat dengan perpaduan warna:
 
-- Espresso: `#362214`
-- Warm Cream: `#faf6f0`
-- Caramel: `#b97a47`
-- Soft Border: `#eadccf`
+- Forest Green: `#243b32`
+- Warm Cream: `#f7f5ed`
+- Sage: `#dce5d8`
+- Copper: `#bd8057`
 
-Desain dibuat agar memberikan kesan hangat dan sesuai dengan identitas brand kopi lokal.
+Desain dibuat untuk memberikan kesan nyaman dan elegan dengan identitas kopi lokal yang tetap modern.
 
-## 🚀 Cara Menjalankan Website
+## Cara Menjalankan Website
 
-1. Download atau clone repository ini.
-2. Buka folder project Selaras Coffee.
+1. Download atau ekstrak folder project Selaras Coffee.
+2. Buka folder project menggunakan Visual Studio Code.
 3. Pastikan file `index.html` dan `style.css` berada dalam folder yang sama.
-4. Buka file `index.html` menggunakan browser.
-5. Website siap digunakan.
+4. Klik kanan pada file `index.html`.
+5. Pilih **Open with Live Server** atau buka langsung menggunakan browser.
+6. Website siap digunakan.
 
-## 📱 Tampilan Responsif
+## Tampilan Responsif
 
-Website dirancang menggunakan Bootstrap 5 sehingga dapat menyesuaikan tampilan pada berbagai ukuran layar, baik desktop, tablet, maupun smartphone.
+Website dirancang menggunakan Bootstrap 5 dan CSS responsif sehingga dapat menyesuaikan tampilan pada berbagai ukuran layar, baik desktop, tablet, maupun smartphone.
 
-## 👥 Informasi
+## Informasi
 
 **Nama Website:** Selaras Coffee  
 **Kategori:** Website UMKM Kopi Lokal  
