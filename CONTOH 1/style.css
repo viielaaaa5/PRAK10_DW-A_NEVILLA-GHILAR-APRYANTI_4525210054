@@ -1,6 +1,4 @@
-/* ==========================================
-   CUSTOM THEME / DESIGN TOKENS
-========================================== */
+/*CUSTOM THEME / DESIGN TOKEN*/
 :root {
     --brand-primary: #164b7a;
     --brand-primary-dark: #0d3457;
@@ -11,9 +9,7 @@
     --brand-radius: 12px;
 }
 
-/* ==========================================
-   DASAR
-========================================== */
+/*DASAR*/
 body {
     color: var(--brand-text);
     line-height: 1.7;
@@ -23,9 +19,7 @@ html {
     scroll-behavior: smooth;
 }
 
-/* ==========================================
-   NAVBAR OVERRIDE
-========================================== */
+/*NAVBAR OVERRIDE*/
 .custom-navbar {
     background-color: var(--brand-primary);
 }
@@ -38,9 +32,7 @@ html {
     color: white;
 }
 
-/* ==========================================
-   HERO
-========================================== */
+/*HERO */
 .hero-section {
     background-color: var(--brand-light);
 }
@@ -50,9 +42,7 @@ html {
     color: var(--brand-primary-dark);
 }
 
-/* ==========================================
-   BUTTON
-========================================== */
+/*BUTTON*/
 .btn-brand {
     background-color: var(--brand-primary);
     border-color: var(--brand-primary);
@@ -76,9 +66,7 @@ html {
     color: white;
 }
 
-/* ==========================================
-   HEADING
-========================================== */
+/*HEADING*/
 .section-label {
     display: block;
     color: var(--brand-primary);
@@ -88,9 +76,7 @@ html {
     margin-bottom: 8px;
 }
 
-/* ==========================================
-   CARD
-========================================== */
+/*CARD*/
 .custom-card {
     border: 1px solid #e2e8ee;
     border-radius: var(--brand-radius);
@@ -119,17 +105,13 @@ html {
     object-fit: cover;
 }
 
-/* ==========================================
-   FOOTER
-========================================== */
+/*FOOTER*/
 .custom-footer {
     background-color: var(--brand-primary-dark);
     color: white;
 }
 
-/* ==========================================
-   MOBILE-FIRST PENYESUAIAN
-========================================== */
+/*MOBILE-FIRST PENYESUAIAN*/
 .hero-section h1 {
     font-size: 2.1rem;
 }
